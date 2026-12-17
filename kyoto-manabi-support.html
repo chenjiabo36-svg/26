@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>京都まなびサポート｜お金の心配で、学ぶことをあきらめない。</title>
+<meta name="description" content="経済的な理由で塾に通えない京都市内の小中学生と保護者のための、無料で学べる場所・オンライン教材・生活支援制度をまとめた情報サイトです。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap">
+<style>
+:root{
+  --ink:#16302e;
+  --ink-2:#3f5856;
+  --ink-3:#6b817f;
+  --teal:#0d7268;
+  --teal-d:#095049;
+  --teal-soft:#e6f3f0;
+  --amber:#e08a15;
+  --amber-soft:#fdf1dc;
+  --bg:#fbfaf5;
+  --card:#ffffff;
+  --line:#e5e1d6;
+  --line-2:#cfd8d5;
+  --shadow:0 10px 30px -18px rgba(22,48,46,.35);
+  --radius:16px;
+  --maxw:1120px;
+}
+html{font-size:17px;scroll-behavior:smooth}
+html.large{font-size:19.5px}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",system-ui,sans-serif;
+  line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+.hero-art svg{width:100%;height:auto}
+a{color:var(--teal-d);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.35rem}
+.serif{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
+
+/* ---------- skip link ---------- */
+.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:.6rem}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,250,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.hd{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.06rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(150deg,var(--teal),#0b8a7c);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 14px -8px rgba(13,114,104,.9);
+}
+.logo .sub{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:.12em}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+nav.main a{
+  display:inline-block;padding:.5rem .72rem;border-radius:9px;
+  font-size:.84rem;font-weight:500;color:var(--ink-2);white-space:nowrap;
+}
+nav.main a:hover{background:var(--teal-soft);color:var(--teal-d);text-decoration:none}
+nav.main a.on{background:var(--teal);color:#fff;font-weight:700}
+.hd-tools{display:flex;align-items:center;gap:.4rem;margin-left:.5rem}
+.fs-btn{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  border-radius:8px;padding:.3rem .5rem;font-size:.72rem;cursor:pointer;
+  font-family:inherit;line-height:1.3;
+}
+.fs-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line-2);background:#fff;
+  border-radius:10px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:.85rem 1.35rem;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--ink-2)}
+.mobile-nav a.on{color:var(--teal-d);font-weight:700;background:var(--teal-soft)}
+
+/* ---------- notice bar ---------- */
+.notice{background:var(--teal-d);color:#eaf6f3;font-size:.78rem}
+.notice .wrap{display:flex;align-items:center;gap:.6rem;padding:.45rem 1.35rem;flex-wrap:wrap}
+.notice b{background:rgba(255,255,255,.16);padding:.1rem .45rem;border-radius:5px;font-weight:700;font-size:.72rem}
+
+/* ---------- layout ---------- */
+.view{display:none}
+.view.on{display:block}
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.eyebrow{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.16em;
+  color:var(--teal);background:var(--teal-soft);padding:.24rem .7rem;border-radius:99px;margin-bottom:.85rem;
+}
+h1,h2,h3,h4{margin:0;line-height:1.5;letter-spacing:.01em}
+h2{font-size:1.62rem;font-weight:900}
+h3{font-size:1.1rem;font-weight:700}
+.lead{color:var(--ink-2);font-size:.95rem;margin:.85rem 0 0}
+
+/* ---------- hero ---------- */
+.hero{padding:3.4rem 0 2.6rem;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,#e8f5f0,rgba(232,245,240,0));
+  z-index:0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.42rem;font-weight:900;line-height:1.45;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--teal);background:linear-gradient(transparent 62%,#cdeae2 62%);padding:0 .1em}
+.hero p.sub{margin:1.15rem 0 0;color:var(--ink-2);font-size:.98rem;max-width:33em}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.8rem 1.3rem;border-radius:11px;
+  font-size:.9rem;font-weight:700;border:1px solid transparent;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 12px 22px -14px rgba(13,114,104,.95)}
+.btn-primary:hover{background:var(--teal-d);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--teal-d);border-color:var(--line-2)}
+.btn-ghost:hover{background:var(--teal-soft);text-decoration:none}
+.hero-meta{display:flex;gap:1.6rem;margin-top:2.1rem;flex-wrap:wrap}
+.hero-meta div{display:flex;flex-direction:column;gap:.1rem}
+.hero-meta b{font-size:1.35rem;font-weight:900;color:var(--teal);line-height:1.2}
+.hero-meta span{font-size:.74rem;color:var(--ink-3)}
+
+/* ---------- quick cards ---------- */
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:-.5rem}
+.qcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);display:block;position:relative;overflow:hidden;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.qcard:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(22,48,46,.5);text-decoration:none}
+.qcard .num{
+  font-family:"Noto Serif JP",serif;font-size:.78rem;font-weight:700;color:var(--amber);
+  letter-spacing:.18em;display:block;margin-bottom:.55rem;
+}
+.qcard h3{font-size:1.02rem;margin-bottom:.35rem;color:var(--ink)}
+.qcard p{margin:0;font-size:.83rem;color:var(--ink-2);line-height:1.8}
+.qcard .go{display:block;margin-top:.9rem;font-size:.8rem;font-weight:700;color:var(--teal)}
+.qcard .ic{
+  position:absolute;right:-8px;bottom:-10px;width:78px;height:78px;opacity:.1;color:var(--teal);
+}
+
+/* ---------- point list ---------- */
+.points{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 1.6rem;margin-top:.4rem}
+.point{display:flex;gap:.85rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.point .n{
+  flex:none;width:30px;height:30px;border-radius:9px;background:var(--teal-soft);color:var(--teal-d);
+  display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:.15rem;
+}
+.point h4{font-size:.95rem;font-weight:700;margin-bottom:.2rem}
+.point p{margin:0;font-size:.83rem;color:var(--ink-2);line-height:1.8}
+
+/* ---------- sdg strip ---------- */
+.sdg{
+  background:linear-gradient(120deg,#0d7268,#0a5f57);border-radius:var(--radius);
+  color:#eaf6f3;padding:2.2rem 2rem;display:grid;grid-template-columns:auto 1fr;gap:1.8rem;align-items:center;
+}
+.sdg .badge{
+  width:92px;height:92px;border-radius:14px;background:#c5192d;color:#fff;
+  display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.15;flex:none;
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.6);
+}
+.sdg .badge b{display:block;font-size:1.7rem;letter-spacing:.02em}
+.sdg .badge span{display:block;font-size:.62rem;font-weight:700;margin-top:.1rem;letter-spacing:.04em}
+.sdg h3{font-size:1.15rem;margin-bottom:.5rem;color:#fff}
+.sdg p{margin:0;font-size:.86rem;line-height:1.85;color:#d6ece7}
+
+/* ---------- news ---------- */
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news li{display:flex;gap:1rem;padding:1rem 1.4rem;border-bottom:1px solid var(--line);align-items:flex-start}
+.news li:last-child{border-bottom:0}
+.news ul{list-style:none;margin:0;padding:0}
+.news .date{flex:none;font-size:.78rem;color:var(--ink-3);font-variant-numeric:tabular-nums;width:5.6em;padding-top:.1rem}
+.news .tag{
+  flex:none;font-size:.68rem;font-weight:700;padding:.12rem .5rem;border-radius:5px;
+  background:var(--teal-soft);color:var(--teal-d);margin-top:.28rem;
+}
+.news .tag.warn{background:var(--amber-soft);color:#9a5d05}
+.news .t{font-size:.86rem;color:var(--ink-2);line-height:1.75}
+
+/* ---------- page head ---------- */
+.phead{padding:2.6rem 0 2.2rem}
+.phead + section > .wrap > .grid-2:first-child,
+.phead + section > .wrap > .grid-3:first-child,
+.phead + section > .wrap > .qa:first-child,
+.phead + section > .wrap > .place:first-child{margin-top:.2rem}
+.crumb{font-size:.74rem;color:var(--ink-3);margin-bottom:.9rem}
+.crumb a{color:var(--ink-3)}
+.phead h1{font-size:2rem;font-weight:900;line-height:1.5}
+.phead .lead{font-size:.92rem;max-width:44em}
+.phead-note{
+  margin-top:1.4rem;background:var(--amber-soft);border-left:4px solid var(--amber);
+  border-radius:0 10px 10px 0;padding:.9rem 1.1rem;font-size:.8rem;color:#7a4b04;line-height:1.8;
+}
+
+/* ---------- filters ---------- */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.8rem 0 1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.42rem .9rem;font-size:.8rem;font-weight:500;cursor:pointer;font-family:inherit;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal-d)}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.search{display:flex;align-items:center;gap:.5rem;margin-left:auto;border:1px solid var(--line-2);border-radius:10px;padding:.35rem .7rem;background:#fff}
+.search input{border:0;outline:0;font-family:inherit;font-size:.83rem;width:9.5em;color:var(--ink);background:transparent}
+.search svg{width:15px;height:15px;color:var(--ink-3);flex:none}
+
+/* ---------- resource cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.05rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.05rem}
+.rcard{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.35rem 1.3rem;
+  display:flex;flex-direction:column;transition:border-color .16s,transform .16s;
+}
+.rcard:hover{border-color:#bcd9d3;transform:translateY(-2px)}
+.rcard .top{display:flex;align-items:flex-start;gap:.6rem;justify-content:space-between}
+.rcard h3{font-size:1rem;line-height:1.6;flex:1}
+.pin{flex:none;font-size:.66rem;font-weight:700;background:var(--amber-soft);color:#9a5d05;padding:.14rem .45rem;border-radius:5px;margin-top:.3rem}
+.rcard p{font-size:.82rem;color:var(--ink-2);margin:.6rem 0 0;line-height:1.8;flex:1}
+.meta{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.meta span{font-size:.68rem;background:#f3f1ea;color:var(--ink-2);padding:.14rem .5rem;border-radius:4px}
+.rcard .link{display:inline-flex;align-items:center;gap:.3rem;margin-top:1rem;font-size:.8rem;font-weight:700;color:var(--teal)}
+.rcard .link::after{content:"↗";font-size:.85em}
+
+/* ---------- place rows ---------- */
+.place{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.5rem;margin-bottom:1rem;
+  display:grid;grid-template-columns:170px 1fr;gap:1.5rem;
+}
+.place .area{border-right:1px dashed var(--line);padding-right:1rem}
+.place .area .k{font-size:.7rem;color:var(--ink-3);letter-spacing:.08em;display:block}
+.place .area b{font-size:1.05rem;display:block;margin-top:.2rem;line-height:1.5}
+.place .area .status{
+  display:inline-block;margin-top:.6rem;font-size:.66rem;font-weight:700;padding:.15rem .5rem;border-radius:5px;
+  background:var(--amber-soft);color:#9a5d05;
+}
+.place .area .status.ok{background:var(--teal-soft);color:var(--teal-d)}
+.place dl{display:grid;grid-template-columns:5.5em 1fr;gap:.45rem .8rem;margin:0;font-size:.83rem}
+.place dt{color:var(--ink-3);font-size:.79rem}
+.place dd{margin:0;color:var(--ink-2);line-height:1.7}
+.placeholder{background:#fff6e0;border-bottom:1.5px dashed var(--amber);padding:0 .2em;border-radius:2px;color:#8a5308}
+
+/* ---------- steps ---------- */
+.steps{counter-reset:s;margin-top:1.4rem;display:grid;gap:.9rem}
+.step{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.15rem 1.3rem;
+}
+.step .no{
+  counter-increment:s;flex:none;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;
+  display:grid;place-items:center;font-size:.82rem;font-weight:900;margin-top:.1rem;
+}
+.step .no::before{content:counter(s)}
+.step h4{font-size:.93rem;margin-bottom:.2rem}
+.step p{margin:0;font-size:.82rem;color:var(--ink-2);line-height:1.8}
+
+/* ---------- support cards ---------- */
+.sup{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.4rem;border-top:3px solid var(--teal)}
+.sup h3{font-size:1.02rem;margin-bottom:.55rem;line-height:1.6}
+.sup p{margin:0 0 .8rem;font-size:.83rem;color:var(--ink-2);line-height:1.85}
+.sup ul{margin:0;padding-left:1.1rem;font-size:.82rem;color:var(--ink-2)}
+.sup li{margin-bottom:.3rem;line-height:1.75}
+
+/* ---------- qa ---------- */
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.qa summary{
+  list-style:none;cursor:pointer;padding:1.1rem 3rem 1.1rem 1.3rem;position:relative;
+  font-size:.92rem;font-weight:700;line-height:1.7;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{
+  content:"Q";font-family:"Noto Serif JP",serif;color:var(--teal);font-weight:700;margin-right:.55rem;
+}
+.qa summary::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;font-weight:400;color:var(--teal);transition:transform .2s;
+}
+.qa[open] summary::after{content:"−"}
+.qa .a{padding:0 1.3rem 1.25rem 2.55rem;font-size:.84rem;color:var(--ink-2);line-height:1.9}
+.qa .a p{margin:0 0 .7rem}
+.qa .a p:last-child{margin-bottom:0}
+
+/* ---------- about ---------- */
+.abox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.6rem 1.5rem}
+.abox h3{font-size:1rem;margin-bottom:.7rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.abox p,.abox li{font-size:.83rem;color:var(--ink-2);line-height:1.9}
+.abox ul{padding-left:1.1rem;margin:.4rem 0}
+.tablebox{overflow-x:auto}
+table.info{width:100%;border-collapse:collapse;font-size:.82rem}
+table.info th,table.info td{border-bottom:1px solid var(--line);padding:.7rem .6rem;text-align:left;vertical-align:top}
+table.info th{color:var(--ink-3);font-weight:500;width:8.5em;white-space:nowrap}
+table.info td{color:var(--ink-2)}
+
+/* ---------- cta ---------- */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.cta h3{font-size:1.15rem;margin-bottom:.35rem}
+.cta p{margin:0;font-size:.84rem;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+footer.site{background:#12302c;color:#c8dcd7;padding:3rem 0 1.6rem;margin-top:3rem;font-size:.82rem}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.2rem}
+footer.site .flogo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:900;margin-bottom:.8rem;font-size:1rem}
+footer.site .flogo .mark{width:34px;height:34px;border-radius:10px;background:#17897c;display:grid;place-items:center;font-size:.9rem}
+footer.site h4{font-size:.8rem;color:#fff;margin-bottom:.7rem;letter-spacing:.06em}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#c8dcd7}
+footer.site a:hover{color:#fff}
+footer.site p{line-height:1.85;font-size:.78rem;color:#a9c2bd;margin:.3rem 0}
+.fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.72rem;color:#8fada8}
+
+/* ---------- back to top ---------- */
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:#fff;border:1px solid var(--line-2);color:var(--teal);cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 20px -10px rgba(0,0,0,.35);z-index:90;font-family:inherit;
+}
+#top-btn.show{display:grid}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero h1{font-size:2rem}
+  .hero-art{order:-1;max-width:420px;margin:0 auto}
+  .quick{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr 1fr}
+  .points{grid-template-columns:1fr}
+  .sdg{grid-template-columns:1fr;gap:1.2rem}
+  .place{grid-template-columns:1fr;gap:.9rem}
+  .place .area{border-right:0;border-bottom:1px dashed var(--line);padding:0 0 .7rem}
+  footer.site .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  html{font-size:16px}
+  html.large{font-size:18px}
+  nav.main,.hd-tools .fs-btn{display:none}
+  .burger{display:flex;margin-left:auto}
+  .hd-tools{margin-left:0}
+  .hero{padding:2rem 0 1.6rem}
+  .hero h1{font-size:1.72rem}
+  section{padding:2.4rem 0}
+  h2{font-size:1.35rem}
+  .phead h1{font-size:1.5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .cta{padding:1.5rem;flex-direction:column;align-items:flex-start}
+  footer.site .fgrid{grid-template-columns:1fr}
+  .hero-meta{gap:1.1rem}
+  .place dl{grid-template-columns:4.6em 1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<!-- ===== ヘッダー ===== -->
+<header class="site">
+  <div class="wrap hd">
+    <a class="logo" href="#/">
+      <span class="mark" aria-hidden="true">ま</span>
+      <span>
+        <span>京都まなびサポート</span>
+        <span class="sub">FREE LEARNING GUIDE FOR KYOTO</span>
+      </span>
+    </a>
+    <nav class="main" id="nav-main">
+      <a href="#/" data-r="home">ホーム</a>
+      <a href="#/learn" data-r="learn">無料で学ぶ</a>
+      <a href="#/places" data-r="places">近くで学ぶ</a>
+      <a href="#/life" data-r="life">生活を支える</a>
+      <a href="#/qa" data-r="qa">よくある質問</a>
+      <a href="#/about" data-r="about">このサイトについて</a>
+    </nav>
+    <div class="hd-tools">
+      <button class="fs-btn" id="fs-normal" type="button" aria-label="文字サイズを標準にする">標準</button>
+      <button class="fs-btn" id="fs-large" type="button" aria-label="文字サイズを大きくする">大</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#/" data-r="home">ホーム</a>
+    <a href="#/learn" data-r="learn">無料で学ぶ</a>
+    <a href="#/places" data-r="places">近くで学ぶ</a>
+    <a href="#/life" data-r="life">生活を支える</a>
+    <a href="#/qa" data-r="qa">よくある質問</a>
+    <a href="#/about" data-r="about">このサイトについて</a>
+  </div>
+</header>
+
+<div class="notice">
+  <div class="wrap">
+    <b>お知らせ</b>
+    <span>このサイトは大学の授業プロジェクト（チーム26）が制作しています。掲載中の施設情報は取材・掲載許可の取得後に確定します。</span>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============================================================
+     ビュー：ホーム
+     ============================================================ -->
+<div class="view on" id="view-home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">京都市内の小中学生と保護者の方へ</span>
+        <h1 class="serif">お金の心配で、<br><em>学ぶことをあきらめない。</em></h1>
+        <p class="sub">
+          塾に通えない。参考書を買えない。そんな理由で勉強をあきらめてしまう前に、
+          京都市には<strong>無料で学べる場所</strong>と<strong>無料で使える教材</strong>が、実はたくさんあります。
+          このサイトは、その情報をひとつにまとめた案内所です。
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#/learn">無料の教材をさがす</a>
+          <a class="btn btn-ghost" href="#/places">近くの学習場所をさがす</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>6</b><span>ページで整理</span></div>
+          <div><b>0円</b><span>サイト利用料</span></div>
+          <div><b>随時</b><span>情報を更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 440" role="img" aria-label="本と鉛筆、学びのイラスト">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e9f5f1"/><stop offset="1" stop-color="#d3ece5"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#12907f"/><stop offset="1" stop-color="#0a5e55"/>
+            </linearGradient>
+            <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3efe3"/>
+            </linearGradient>
+          </defs>
+          <circle cx="270" cy="212" r="176" fill="url(#g1)"/>
+          <circle cx="270" cy="212" r="176" fill="none" stroke="#c6e5dd" stroke-width="1.5" stroke-dasharray="4 7"/>
+          <path d="M118 330c40-26 96-26 152-6 56-20 112-20 152 6" fill="none" stroke="#bcd9d1" stroke-width="2"/>
+          <!-- 本 -->
+          <path d="M160 268l110-22 110 22-110 24z" fill="#0a5e55"/>
+          <path d="M160 268l110-22 0 46-110 22z" fill="#ffffff"/>
+          <path d="M270 246l110 22 0 24-110-24z" fill="#e8f1ee"/>
+          <path d="M180 268l70-14 0 8-70 14z" fill="#cfe3de"/>
+          <path d="M180 282l70-14 0 7-70 14z" fill="#ddebe7"/>
+          <path d="M292 262l64 13 0 7-64-13z" fill="#b9d6cf"/>
+          <!-- 上の本 -->
+          <path d="M206 232l64-18 64 18-64 18z" fill="#e08a15"/>
+          <path d="M206 232l64-18 0 22-64 18z" fill="#fffdf7"/>
+          <path d="M270 214l64 18 0 18-64-18z" fill="#f4e4c4"/>
+          <!-- 鉛筆 -->
+          <g transform="rotate(-24 388 250)">
+            <rect x="352" y="243" width="86" height="15" rx="3" fill="#12907f"/>
+            <rect x="352" y="243" width="86" height="5" rx="2.5" fill="#3fb3a3"/>
+            <path d="M438 243l20 7.5-20 7.5z" fill="#f0d9a8"/>
+            <path d="M452 248l6 2.5-6 2.5z" fill="#16302e"/>
+            <rect x="336" y="243" width="16" height="15" rx="3" fill="#f0a3a3"/>
+          </g>
+          <!-- 葉 -->
+          <path d="M126 214c0-26 20-44 44-44 0 26-20 44-44 44z" fill="#8fcfbf"/>
+          <path d="M126 214c18-12 32-26 40-42" fill="none" stroke="#0a5e55" stroke-width="1.5" opacity=".4"/>
+          <path d="M420 156c0-20 15-34 34-34 0 20-15 34-34 34z" fill="#c9e7de"/>
+          <!-- 吹き出し -->
+          <g transform="translate(300 92)">
+            <rect width="112" height="58" rx="16" fill="#ffffff" stroke="#d8e6e2"/>
+            <path d="M26 58l-6 14 18-14z" fill="#ffffff" stroke="#d8e6e2"/>
+            <rect x="16" y="18" width="80" height="7" rx="3.5" fill="#2a4a46"/>
+            <rect x="16" y="33" width="54" height="7" rx="3.5" fill="#bcd9d1"/>
+          </g>
+          <!-- きらきら -->
+          <path d="M170 132l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#e0a949"/>
+          <path d="M402 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#8fcfbf"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="quick">
+        <a class="qcard" href="#/learn">
+          <span class="num">01 / LEARN ONLINE</span>
+          <h3>無料で学ぶ</h3>
+          <p>国の学習サイト、NHK for School、無料プリントなど、0円で使える教材を教科・学年別にまとめました。</p>
+          <span class="go">教材をさがす →</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg>
+        </a>
+        <a class="qcard" href="#/places">
+          <span class="num">02 / LEARN NEARBY</span>
+          <h3>近くで学ぶ</h3>
+          <p>公民館・図書館などの無料学習スペースや、地域の学習支援教室の探し方を紹介します。</p>
+          <span class="go">場所をさがす →</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+        </a>
+        <a class="qcard" href="#/life">
+          <span class="num">03 / SUPPORT LIFE</span>
+          <h3>生活を支える</h3>
+          <p>プリント代を節約する方法、文房具の支援、就学援助制度など、家計の負担を減らす制度を紹介します。</p>
+          <span class="go">支援制度を見る →</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 5v8l-9 5-9-5V8z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">このサイトでできること</span>
+        <h2>「どこに聞けばいいかわからない」を、なくす。</h2>
+        <p class="lead">
+          学習支援の情報は、学校・公民館・市の窓口・インターネットに散らばっていて、探すこと自体が負担になっています。
+          このサイトは、その情報をひとつの場所に集め、はじめて見る人でも迷わない言葉で書くことを大切にしました。
+        </p>
+      </div>
+      <div class="points">
+        <div class="point">
+          <div class="n">1</div>
+          <div>
+            <h4>すべて無料の情報だけを掲載</h4>
+            <p>有料の塾・教材の広告は掲載しません。0円で使えるもの、申請すれば支援が受けられるものだけを集めています。</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="n">2</div>
+          <div>
+            <h4>学年・教科からさがせる</h4>
+            <p>「小学3年生の算数」「中学英語」など、いま必要な教材にすぐたどり着けるように分類しました。</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="n">3</div>
+          <div>
+            <h4>スマートフォンでも読みやすく</h4>
+            <p>文字サイズの切り替え、読み上げに配慮した構造にしています。保護者の方がスマホで確認する使い方を想定しています。</p>
+          </div>
+        </div>
+        <div class="point">
+          <div class="n">4</div>
+          <div>
+            <h4>地域の協力を明記</h4>
+            <p>掲載している施設情報は、公民館など提供元の許可を得たものだけを載せています。出典と更新日を各ページに表示します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sdg">
+        <div class="badge"><span>SDGs</span><b>4</b><span>QUALITY<br>EDUCATION</span></div>
+        <div>
+          <h3>このサイトは SDGs 目標4「質の高い教育をみんなに」に取り組んでいます</h3>
+          <p>
+            家庭の経済状況によって、子どもの学習機会に差が生まれています。日本でも、経済的な理由で学習塾や習い事をあきらめる子どもは少なくありません。
+            誰もが同じように学べる社会をつくるために、まず「使える支援がある」ことを知ってもらう必要があります。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新情報</span>
+        <h2>お知らせ</h2>
+      </div>
+      <div class="news">
+        <ul>
+          <li>
+            <span class="date">2026.12.17</span>
+            <span class="tag">更新</span>
+            <span class="t">「生活を支える」ページに、就学援助制度と学習プリントの節約方法を追加しました。</span>
+          </li>
+          <li>
+            <span class="date">2026.12.10</span>
+            <span class="tag">更新</span>
+            <span class="t">無料オンライン教材を8件に整理し、学年・教科で絞り込めるようにしました。</span>
+          </li>
+          <li>
+            <span class="date">2026.12.03</span>
+            <span class="tag warn">取材中</span>
+            <span class="t">京都市内の公民館3か所に取材を依頼し、掲載許可の確認を進めています。</span>
+          </li>
+          <li>
+            <span class="date">2026.11.26</span>
+            <span class="tag">公開</span>
+            <span class="t">「京都まなびサポート」を公開しました。内容は随時追加します。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     ビュー：無料で学ぶ
+     ============================================================ -->
+<div class="view" id="view-learn">
+  <section class="phead">
+    <div class="wrap">
+      <div class="crumb"><a href="#/">ホーム</a> ／ 無料で学ぶ</div>
+      <span class="eyebrow">01 / LEARN ONLINE</span>
+      <h1>お金をかけずに学べる、無料の教材</h1>
+      <p class="lead">
+        国や公共機関、教育機関が公開している無料の学習サイトを集めました。登録なしで使えるものがほとんどです。
+        学校の授業の復習、テスト前の確認、苦手な単元のやり直しに使ってください。
+      </p>
+      <div class="phead-note">
+        <strong>使い方のヒント：</strong>1日に「15分だけ」と決めて使うと続きます。動画を見たあとは、同じ単元のプリントを1枚だけ解くと身につきます。
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="filters" id="learn-filters">
+        <button class="chip on" type="button" data-f="all">すべて</button>
+        <button class="chip" type="button" data-f="elem">小学生</button>
+        <button class="chip" type="button" data-f="junior">中学生</button>
+        <button class="chip" type="button" data-f="print">プリント</button>
+        <button class="chip" type="button" data-f="video">動画</button>
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" id="learn-search" placeholder="キーワード検索" aria-label="教材を検索">
+        </div>
+      </div>
+
+      <div class="grid-3" id="learn-grid">
+        <article class="rcard" data-tags="elem junior video print" data-key="NHK for School 動画 全教科 理科 社会 国語 算数 数学">
+          <div class="top"><h3>NHK for School</h3><span class="pin">公共</span></div>
+          <p>小学校1年生から中学校3年生までの授業動画が、教科ごとに数千本公開されています。1本10分前後なので、苦手な単元だけ見る使い方ができます。</p>
+          <div class="meta"><span>小学生</span><span>中学生</span><span>動画</span><span>登録不要</span></div>
+          <a class="link" href="https://www.nhk.or.jp/school/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem junior print video" data-key="文部科学省 子供の学び応援サイト 学習支援コンテンツポータル">
+          <div class="top"><h3>文部科学省 学習支援コンテンツポータル</h3><span class="pin">公共</span></div>
+          <p>国が選んだ学習サイトへのリンク集です。「小学生向け」「中学生向け」に分かれ、教科別に整理されています。まずここから探すのがおすすめです。</p>
+          <div class="meta"><span>小学生</span><span>中学生</span><span>リンク集</span><span>登録不要</span></div>
+          <a class="link" href="https://www.mext.go.jp/a_menu/ikusei/gakusyushien/index_00001.htm" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem print" data-key="ちびむすドリル 無料 プリント 算数 国語 漢字 小学">
+          <div class="top"><h3>ちびむすドリル</h3><span class="pin">無料</span></div>
+          <p>小学生向けの学習プリントを無料でダウンロードできます。算数・国語・理科・社会のほか、漢字練習や運筆のプリントもあります。</p>
+          <div class="meta"><span>小学生</span><span>プリント</span><span>印刷必要</span></div>
+          <a class="link" href="https://happylilac.net/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem junior video print" data-key="Yahoo きっず 学習 まなび 子ども 検索">
+          <div class="top"><h3>Yahoo!きっず</h3><span class="pin">無料</span></div>
+          <p>子ども向けの検索サイトです。調べ学習の入口として使いやすく、写真や図鑑のコーナーもあります。夏休みの自由研究にも使えます。</p>
+          <div class="meta"><span>小学生</span><span>調べ学習</span><span>登録不要</span></div>
+          <a class="link" href="https://kids.yahoo.co.jp/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem junior print video" data-key="学研キッズネット 科学 実験 工作 自由研究">
+          <div class="top"><h3>学研キッズネット</h3><span class="pin">無料</span></div>
+          <p>理科の実験、工作、自由研究のテーマがまとまっています。「なぜだろう」を調べる練習に向いています。家庭にあるものでできる実験が多いです。</p>
+          <div class="meta"><span>小学生</span><span>中学生</span><span>理科</span></div>
+          <a class="link" href="https://kids.gakken.co.jp/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="junior video print" data-key="NHK 高校講座 中学 数学 英語 理科 国語">
+          <div class="top"><h3>NHK 高校講座</h3><span class="pin">公共</span></div>
+          <p>中学生が先取りしたい単元や、高校進学後に備えたい内容を動画で学べます。教科書レベルの内容を、映像でていねいに説明しています。</p>
+          <div class="meta"><span>中学生</span><span>動画</span><span>先取り</span></div>
+          <a class="link" href="https://www.nhk.or.jp/kokokoza/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem junior print" data-key="京都府 教育委員会 京都 学習 資料 高校入試">
+          <div class="top"><h3>京都府教育委員会</h3><span class="pin">地域</span></div>
+          <p>京都府の学校教育に関する情報が公開されています。府内の教育施策や、家庭での学習に関する資料を確認できます。</p>
+          <div class="meta"><span>京都</span><span>保護者向け</span><span>制度</span></div>
+          <a class="link" href="https://www.kyoto-be.ne.jp/" target="_blank" rel="noopener">サイトを開く</a>
+        </article>
+
+        <article class="rcard" data-tags="elem junior print" data-key="教科書 出版社 無料 資料 光村図書 東京書籍">
+          <div class="top"><h3>教科書会社の無料資料</h3><span class="pin">無料</span></div>
+          <p>主要な教科書出版社は、教科書の補助教材やワークシートを無料公開しています。学校で使っている教科書の出版社を確認して探してみてください。</p>
+          <div class="meta"><span>小学生</span><span>中学生</span><span>プリント</span></div>
+          <span class="link" style="color:#6b817f;cursor:default">学校の教科書で出版社を確認</span>
+        </article>
+      </div>
+
+      <div class="phead-note" style="margin-top:1.6rem">
+        <strong>注意：</strong>外部サイトへのリンクです。内容や公開状況は各サイトの運営者が決めるため、予告なく変更・終了する場合があります。
+        最終確認日：2026年12月17日。
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     ビュー：近くで学ぶ
+     ============================================================ -->
+<div class="view" id="view-places">
+  <section class="phead">
+    <div class="wrap">
+      <div class="crumb"><a href="#/">ホーム</a> ／ 近くで学ぶ</div>
+      <span class="eyebrow">02 / LEARN NEARBY</span>
+      <h1>近くに、無料で勉強できる場所がある</h1>
+      <p class="lead">
+        家で集中できないとき、誰かに教えてほしいとき、京都市内には無料で使える学習スペースがあります。
+        公民館の会議室、図書館の学習室、地域の学習支援教室など、目的別に探してみてください。
+      </p>
+      <div class="phead-note">
+        <strong>掲載について：</strong>このページの施設情報は、各施設への取材と掲載許可の取得を進めている段階です。
+        公開時には、施設名・住所・利用条件を提供元の確認済みの内容に差し替えます。現在は構成のサンプルとして掲載しています。
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="place">
+        <div class="area">
+          <span class="k">AREA 01</span>
+          <b>京都市内 公民館<br>（取材先 A）</b>
+          <span class="status">取材・許可申請中</span>
+        </div>
+        <dl>
+          <dt>施設名</dt><dd><span class="placeholder">〇〇公民館</span>（取材後に確定）</dd>
+          <dt>できること</dt><dd>会議室・和室の無料開放、自習スペースの利用。学校の宿題や自主学習に使えます。</dd>
+          <dt>対象</dt><dd>市内在住の小中学生とその保護者（施設の利用規則に従う）</dd>
+          <dt>費用</dt><dd>無料（一部の部屋は使用料が必要な場合があります）</dd>
+          <dt>利用方法</dt><dd>窓口で利用目的を伝えて申し込み。初回は保護者の同伴が望ましいです。</dd>
+          <dt>確認事項</dt><dd>開館時間・休館日・空き状況は、各公民館に直接お問い合わせください。</dd>
+        </dl>
+      </div>
+
+      <div class="place">
+        <div class="area">
+          <span class="k">AREA 02</span>
+          <b>地域の図書館<br>学習室・閲覧室</b>
+          <span class="status">取材・許可申請中</span>
+        </div>
+        <dl>
+          <dt>施設名</dt><dd><span class="placeholder">〇〇図書館</span>（取材後に確定）</dd>
+          <dt>できること</dt><dd>学習室での自習、参考書・辞典の館内利用、レファレンス（調べものの相談）。</dd>
+          <dt>対象</dt><dd>どなたでも（年齢制限は施設により異なります）</dd>
+          <dt>費用</dt><dd>無料</dd>
+          <dt>利用方法</dt><dd>入館は自由。学習室が混雑する時期は整理券が必要な場合があります。</dd>
+          <dt>確認事項</dt><dd>飲み物・私語・席の確保など、館内ルールを必ず確認してください。</dd>
+        </dl>
+      </div>
+
+      <div class="place">
+        <div class="area">
+          <span class="k">AREA 03</span>
+          <b>地域の無料<br>学習支援教室</b>
+          <span class="status">取材・許可申請中</span>
+        </div>
+        <dl>
+          <dt>実施主体</dt><dd><span class="placeholder">地域団体・学生ボランティア</span>（取材後に確定）</dd>
+          <dt>できること</dt><dd>大学生ボランティアによる宿題サポート、基礎科目の復習、進路の相談。</dd>
+          <dt>対象</dt><dd>経済的な理由で学習塾に通いにくい小中学生</dd>
+          <dt>費用</dt><dd>無料</dd>
+          <dt>利用方法</dt><dd>事前申し込み制。定員に達し次第締め切る場合があります。</dd>
+          <dt>確認事項</dt><dd>実施日・会場・申込方法は、実施団体の案内で確認してください。</dd>
+        </dl>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.6rem 0 1rem">場所を探すときの3つのコツ</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>まず「公民館」と「図書館」をあたる</h4>
+            <p>京都市内には多くの公民館・図書館があります。無料で使える自習スペースがあるかを、電話か窓口で聞いてみるのが一番早い方法です。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>学校の先生に相談する</h4>
+            <p>「家で勉強する場所がない」「塾に行けない」と伝えるだけで、学校が地域の支援制度を紹介してくれることがあります。相談は無料です。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>利用のルールを先に確認する</h4>
+            <p>公共施設は飲食・私語・長時間の席の使用に決まりがあります。初めて行くときは、受付で「勉強に使いたい」と伝えると案内してもらえます。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem">
+        <div>
+          <h3>施設の情報提供・掲載のご協力をお願いします</h3>
+          <p>公民館・図書館・学習支援団体の皆さまへ。無料で学べる場所の情報を掲載させていただけないでしょうか。</p>
+        </div>
+        <a class="btn btn-primary" href="#/about">掲載について問い合わせる</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     ビュー：生活を支える
+     ============================================================ -->
+<div class="view" id="view-life">
+  <section class="phead">
+    <div class="wrap">
+      <div class="crumb"><a href="#/">ホーム</a> ／ 生活を支える</div>
+      <span class="eyebrow">03 / SUPPORT LIFE</span>
+      <h1>学びにかかるお金を、減らす方法</h1>
+      <p class="lead">
+        勉強を続けるには、教材や印刷、文房具にもお金がかかります。ここでは、家庭の負担を減らすための制度と、
+        すぐに使える節約の方法をまとめました。申請が必要なものは、窓口の場所も書いています。
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2" style="margin-top:.4rem">
+        <div class="sup">
+          <h3>就学援助制度（要申請）</h3>
+          <p>経済的な理由で学校生活が難しい家庭に、学用品費・給食費・修学旅行費などが支給される制度です。小中学校に在籍していれば申し込めます。</p>
+          <ul>
+            <li>申請先：通っている学校の事務室（市内在住なら居住区の窓口でも案内）</li>
+            <li>必要なもの：申請書、収入がわかる書類、振込口座の情報</li>
+            <li>注意：申請できる時期が決まっている場合があります。まず学校に確認してください。</li>
+          </ul>
+        </div>
+
+        <div class="sup">
+          <h3>教科書は無償で配られています</h3>
+          <p>小中学校の教科書は、法律にもとづいて無償で配布されます。費用はかかりません。もし教科書をなくしたり汚したりしても、まずは担任の先生に相談してください。</p>
+          <ul>
+            <li>対象：小中学校に在籍する児童・生徒</li>
+            <li>費用：0円</li>
+            <li>相談先：学校の担任・事務室</li>
+          </ul>
+        </div>
+
+        <div class="sup">
+          <h3>プリントは公共施設のプリンターで</h3>
+          <p>家庭にプリンターがない場合、コンビニの複合機で印刷できます。白黒なら1枚10円前後（店舗により異なる）です。まとめて印刷すると移動の回数が減ります。</p>
+          <ul>
+            <li>印刷前にプレビューでページ数を確認する（無駄な印刷を減らす）</li>
+            <li>両面印刷・2ページ割付を使うと用紙代が半分になります</li>
+            <li>図書館のコピー機は館内資料のみ対応の場合があるため、事前に確認を</li>
+          </ul>
+        </div>
+
+        <div class="sup">
+          <h3>家庭でできる節約の工夫</h3>
+          <p>問題集を買わなくても、工夫次第で学習環境は整います。お金をかけない方法を、できるところから試してみてください。</p>
+          <ul>
+            <li>ノートは最後のページまで使う。裏面も活用する</li>
+            <li>間違えた問題だけを別のノートに写して「復習ノート」にする</li>
+            <li>プリントは1回解いたら捨てずに、1か月後にもう一度解く</li>
+            <li>文房具は地域のイベントや学校の配布品を活用する</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.8rem 0 1rem">就学援助を申請する流れ</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>学校の事務室に「就学援助の申請をしたい」と伝える</h4>
+            <p>申請書をもらえます。「相談したいことがある」と切り出すだけで大丈夫です。内容は他の生徒に伝わることはありません。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>必要書類をそろえる</h4>
+            <p>収入がわかる書類（源泉徴収票など）と、振込先の口座情報を用意します。何が必要かは学校ごとに違うため、一覧をもらってください。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>申請書を提出する</h4>
+            <p>提出期限を必ず確認します。期限を過ぎると、その年度は受けられない場合があります。間に合わないときは、まず相談してください。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="no"></div>
+          <div>
+            <h4>認定の結果を待つ</h4>
+            <p>審査のうえ、認定されると学用品費などが支給されます。結果が届くまで数週間から数か月かかることがあります。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phead-note" style="margin-top:1.8rem">
+        <strong>ご注意：</strong>制度の内容・申請時期・必要書類は、年度や自治体によって変わります。このページは一般的な流れをまとめたもので、
+        最終的には学校または京都市の窓口で確認してください。最終確認日：2026年12月17日。
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     ビュー：よくある質問
+     ============================================================ -->
+<div class="view" id="view-qa">
+  <section class="phead">
+    <div class="wrap" style="max-width:928px">
+      <div class="crumb"><a href="#/">ホーム</a> ／ よくある質問</div>
+      <span class="eyebrow">04 / Q&amp;A</span>
+      <h1>保護者の方からよくある質問</h1>
+      <p class="lead">
+        「聞きたいけど、どこに聞けばいいかわからない」。そんな疑問をまとめました。あてはまる質問をタップすると、回答が開きます。
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap" style="max-width:928px">
+      <details class="qa" open>
+        <summary>塾に行かせられません。それでも成績は上がりますか。</summary>
+        <div class="a">
+          <p>塾に通わなくても、学校の授業と家庭学習をていねいに積み上げれば、力はつきます。大切なのは時間の長さより「毎日続けること」と「わからないところを残さないこと」です。</p>
+          <p>このサイトの「無料で学ぶ」ページにある動画教材は、学校の教科書と同じ順番で単元が並んでいます。授業でわからなかった単元を、その日のうちに10分だけ動画で見直す使い方が効果的です。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>パソコンやタブレットが家にありません。動画教材は使えませんか。</summary>
+        <div class="a">
+          <p>使えます。学校や公民館、図書館の共用パソコンから見ることができます。また、スマートフォンでも視聴できるサイトが多いです。</p>
+          <p>通信量が心配な場合は、Wi-Fiのある公共施設で見る、動画を家で見る回数を減らしてプリント中心にする、といった方法があります。まずは「無料で学ぶ」ページのプリント教材から始めるのがおすすめです。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>就学援助は、収入がいくら以下なら受けられますか。</summary>
+        <div class="a">
+          <p>所得の基準は自治体ごとに決められており、家族の人数によっても変わります。このサイトでは具体的な金額を掲載していません。正確な基準は、学校の事務室または京都市の窓口で確認してください。</p>
+          <p>「基準に合うかわからない」という段階でも相談できます。申請して認定されなかったとしても、不利益になることはありません。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>子どもが「勉強しても無駄」と言います。どう声をかければいいですか。</summary>
+        <div class="a">
+          <p>まず、そう言う気持ちを受けとめてあげてください。背景には「わからないまま置いていかれている」「頑張っても結果が出ない」という体験があることが多いです。</p>
+          <p>声かけは「なんで勉強しないの」ではなく、「どこがわからなくなったのか、一緒に見てみよう」のように、原因を一緒に探す言い方が効果的です。学校の先生や、地域の学習支援教室のボランティアに相談するのも方法のひとつです。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>公民館の学習スペースは、予約が必要ですか。</summary>
+        <div class="a">
+          <p>施設によって異なります。自習スペースとして開放している部屋は予約不要のことが多く、会議室を貸切で使う場合は予約と使用料が必要な場合があります。</p>
+          <p>このサイトの「近くで学ぶ」ページでは、各施設の条件を取材して掲載する予定です。それまでは、直接施設へ電話で確認してください。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>このサイトの情報は、誰が確認していますか。</summary>
+        <div class="a">
+          <p>このサイトは、大学の授業プロジェクト（チーム26）が制作しています。オンライン教材のリンクは2026年12月17日時点で確認したものです。</p>
+          <p>施設情報については、各施設に取材し、掲載の許可を得たうえで公開する方針です。現在は許可申請中の項目があり、「取材中」と表示しています。誤りを見つけた場合は、お問い合わせからご連絡ください。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>個人情報を入力する必要はありますか。</summary>
+        <div class="a">
+          <p>ありません。このサイトは情報を読むだけのサイトで、氏名・住所・学校名などの入力を求めることはありません。会員登録もありません。</p>
+          <p>外部の学習サイトに登録する場合は、そのサイトの利用規約を必ず確認してください。無料をうたうサイトでも、クレジットカード情報を求められたら一度立ち止まってください。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>うちの地域の情報が載っていません。追加してもらえますか。</summary>
+        <div class="a">
+          <p>掲載のご依頼を受け付けています。「このサイトについて」ページのお問い合わせから、施設名・提供できる支援の内容・連絡先をお知らせください。</p>
+          <p>掲載にあたっては、提供元の許可を確認させていただきます。すべてのご依頼に掲載できるわけではありませんが、できるだけ地域の情報を増やしていきたいと考えています。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     ビュー：このサイトについて
+     ============================================================ -->
+<div class="view" id="view-about">
+  <section class="phead">
+    <div class="wrap">
+      <div class="crumb"><a href="#/">ホーム</a> ／ このサイトについて</div>
+      <span class="eyebrow">05 / ABOUT</span>
+      <h1>このサイトについて</h1>
+      <p class="lead">
+        「京都まなびサポート」は、経済的な理由で学習機会をあきらめないために作られた、無料の情報サイトです。
+        誰が作り、何を大切にしているのかを説明します。
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2">
+        <div class="abox">
+          <h3>なぜ、このサイトを作ったのか</h3>
+          <p>学習塾や参考書にかかる費用は、家計にとって大きな負担です。しかし日本には、無料で使える教材も、無料で学べる場所も、申請できる支援制度も、すでにたくさんあります。</p>
+          <p>問題は「知られていないこと」でした。情報が学校・公民館・市の窓口・インターネットに散らばっていて、忙しい保護者がたどり着けない。だから、ひとつの場所にまとめることにしました。</p>
+        </div>
+        <div class="abox">
+          <h3>大切にしていること</h3>
+          <ul>
+            <li>無料の情報だけを扱い、有料サービスの広告は載せない</li>
+            <li>はじめて見る人にもわかる言葉で書く</li>
+            <li>施設情報は提供元の許可を得たものだけを掲載する</li>
+            <li>出典と最終確認日を必ず表示する</li>
+            <li>スマートフォンでも読みやすく、文字の大きさを変えられるようにする</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.8rem 0 1rem">SDGsとの関係</h2>
+      <div class="sdg" style="background:linear-gradient(120deg,#0d7268,#0a5f57)">
+        <div class="badge"><span>SDGs</span><b>4</b><span>QUALITY<br>EDUCATION</span></div>
+        <div>
+          <h3>目標4「質の高い教育をみんなに」／目標10「人や国の不平等をなくそう」</h3>
+          <p>
+            家庭の経済状況が、子どもの学力を左右してしまう。この状況を少しでも変えるため、学習機会に関する情報の格差をなくすことを目指しています。
+            情報にたどり着ける人と、たどり着けない人の差を、このサイトで埋めたいと考えています。
+          </p>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.8rem 0 1rem">運営について</h2>
+      <div class="tablebox">
+        <table class="info">
+          <tbody>
+            <tr><th>サイト名</th><td>京都まなびサポート</td></tr>
+            <tr><th>制作</th><td>大学の授業プロジェクト「リーダーシップ・プロジェクト」チーム26</td></tr>
+            <tr><th>公開</th><td>2026年11月26日</td></tr>
+            <tr><th>最終更新</th><td>2026年12月17日</td></tr>
+            <tr><th>対象</th><td>京都市内の小中学生とその保護者</td></tr>
+            <tr><th>費用</th><td>無料（会員登録・個人情報の入力は不要）</td></tr>
+            <tr><th>取材協力</th><td>京都市内の公民館・図書館・地域の学習支援団体（掲載許可申請中）</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.8rem 0 1rem">免責事項</h2>
+      <div class="abox">
+        <ul>
+          <li>掲載している情報は、公開時点で確認した内容です。制度や施設の条件は変更される場合があります。最終的な判断は、各機関の公式情報でご確認ください。</li>
+          <li>外部サイトへのリンク先の内容について、当サイトは責任を負いません。</li>
+          <li>施設情報のうち「取材中」と表示しているものは、掲載許可の取得前の構成サンプルです。確定情報ではありません。</li>
+          <li>当サイトは、学習支援そのものを提供するものではありません。支援の申し込みは各実施機関へお願いします。</li>
+        </ul>
+      </div>
+
+      <h2 style="font-size:1.25rem;margin:2.8rem 0 1rem">お問い合わせ</h2>
+      <div class="cta">
+        <div>
+          <h3>情報の訂正・掲載のご依頼</h3>
+          <p>「この情報が古い」「うちの施設も掲載してほしい」など、ご連絡をお待ちしています。内容を確認のうえ、順次反映します。</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:info@example.ac.jp?subject=%E4%BA%AC%E9%83%BD%E3%81%BE%E3%81%AA%E3%81%B3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+      </div>
+      <p style="font-size:.78rem;color:#6b817f;margin-top:.9rem">※ メールアドレスは授業プロジェクト用の仮のものです。公開時には実際の連絡先に差し替えます。</p>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="flogo"><span class="mark" aria-hidden="true">ま</span><span>京都まなびサポート</span></div>
+        <p>お金の心配で、学ぶことをあきらめないために。<br>京都市内の小中学生と保護者のための、無料学習情報サイトです。</p>
+        <p>制作：大学の授業プロジェクト「リーダーシップ・プロジェクト」チーム26</p>
+      </div>
+      <div>
+        <h4>ページ</h4>
+        <ul>
+          <li><a href="#/">ホーム</a></li>
+          <li><a href="#/learn">無料で学ぶ</a></li>
+          <li><a href="#/places">近くで学ぶ</a></li>
+          <li><a href="#/life">生活を支える</a></li>
+          <li><a href="#/qa">よくある質問</a></li>
+          <li><a href="#/about">このサイトについて</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ご利用にあたって</h4>
+        <ul>
+          <li><a href="#/about">免責事項</a></li>
+          <li><a href="#/about">お問い合わせ</a></li>
+          <li><a href="#/about">掲載のご依頼</a></li>
+        </ul>
+        <p style="margin-top:.9rem">最終更新：2026年12月17日</p>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 京都まなびサポート（授業プロジェクト）</span>
+      <span>SDGs 目標4：質の高い教育をみんなに</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="ページの先頭へ戻る">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- ルーター ---------- */
+  var routes = ["home","learn","places","life","qa","about"];
+  var views = {};
+  routes.forEach(function(r){ views[r] = document.getElementById("view-" + r); });
+
+  function currentRoute(){
+    var h = location.hash.replace(/^#\/?/, "").split("?")[0];
+    return routes.indexOf(h) >= 0 ? h : "home";
+  }
+
+  function render(){
+    var r = currentRoute();
+    routes.forEach(function(k){
+      if (views[k]) views[k].classList.toggle("on", k === r);
+    });
+    document.querySelectorAll("nav.main a, .mobile-nav a").forEach(function(a){
+      a.classList.toggle("on", a.getAttribute("data-r") === r);
+    });
+    document.getElementById("mobile-nav").classList.remove("open");
+    document.getElementById("burger").setAttribute("aria-expanded","false");
+    window.scrollTo(0,0);
+  }
+
+  window.addEventListener("hashchange", render);
+
+  /* ---------- モバイルメニュー ---------- */
+  document.getElementById("burger").addEventListener("click", function(){
+    var nav = document.getElementById("mobile-nav");
+    var open = nav.classList.toggle("open");
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  /* ---------- 文字サイズ ---------- */
+  var fsN = document.getElementById("fs-normal");
+  var fsL = document.getElementById("fs-large");
+  function applyFont(large){
+    document.documentElement.classList.toggle("large", large);
+    fsL.classList.toggle("on", large);
+    fsN.classList.toggle("on", !large);
+  }
+  fsN.addEventListener("click", function(){ applyFont(false); });
+  fsL.addEventListener("click", function(){ applyFont(true); });
+  applyFont(false);
+
+  /* ---------- 教材フィルター・検索 ---------- */
+  var grid = document.getElementById("learn-grid");
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll(".rcard")) : [];
+  var activeFilter = "all";
+  var searchInput = document.getElementById("learn-search");
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || "").trim().toLowerCase();
+    cards.forEach(function(c){
+      var tags = (c.getAttribute("data-tags") || "").split(" ");
+      var key = (c.getAttribute("data-key") || "") + " " + c.textContent;
+      var okTag = activeFilter === "all" || tags.indexOf(activeFilter) >= 0;
+      var okText = !q || key.toLowerCase().indexOf(q) >= 0;
+      c.style.display = (okTag && okText) ? "" : "none";
+    });
+  }
+
+  document.querySelectorAll("#learn-filters .chip").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll("#learn-filters .chip").forEach(function(b){ b.classList.remove("on"); });
+      btn.classList.add("on");
+      activeFilter = btn.getAttribute("data-f");
+      applyFilter();
+    });
+  });
+  if (searchInput) searchInput.addEventListener("input", applyFilter);
+
+  /* ---------- トップへ戻る ---------- */
+  var topBtn = document.getElementById("top-btn");
+  window.addEventListener("scroll", function(){
+    topBtn.classList.toggle("show", window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->
